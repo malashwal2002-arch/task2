@@ -23,35 +23,33 @@ img {
     max-height: calc(100% - 2px);
 }
 
+.photo {
+    float: left; 
+}
 
-.photo:nth-child(5n+1) {
-    float: left;
+.photo:nth-child(5n+1) { 
     width: 33%;
     height: 100%;
 }
 
-.photo:nth-child(5n+2) {
-    float: left;
+.photo:nth-child(5n+2) { 
     width: 48%;
     height: 50%;
 }
 
 .photo:nth-child(5n+3) {
-    float: left;
     width: 19%;
     height: 50%;
 
 }
 
 .photo:nth-child(5n+4) {
-    float: left;
     width: 19%;
     height: 50%;
 
 }
 
 .photo:nth-child(5n+5) {
-    float: left;
     width: 48%;
     height: 50%;
 }
